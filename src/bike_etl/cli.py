@@ -9,7 +9,9 @@ from bike_etl.pipeline import run
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(description="Prepare the London bike-sharing data for Tableau.")
+    parser = argparse.ArgumentParser(
+        description="Prepare the London bike-sharing data for Tableau."
+    )
     parser.add_argument("--output", default="london_bikes_final.xlsx", help="Excel file to write")
     parser.add_argument(
         "--source",
